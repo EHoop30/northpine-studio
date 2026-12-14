@@ -4,27 +4,27 @@ description: "The 15 largest federal contracts with a start date in the last 7 d
 ---
 # Largest new federal contracts this week
 
-_Updated 2026-11-16. Source: USAspending.gov API. Generated automatically; figures are as reported by the source._
+_Updated 2026-12-14. Source: USAspending.gov API. Generated automatically; figures are as reported by the source._
 
-Contracts (not grants or loans) that began between 2026-11-09 and 2026-11-16, largest first. Amounts are the current obligated value reported at the time of the query and can change.
+Contracts (not grants or loans) that began between 2026-12-07 and 2026-12-14, largest first. Amounts are the current obligated value reported at the time of the query and can change.
 
 | Recipient | Amount | Agency | Start | Award ID |
 |---|---|---|---|---|
-| C&T TECHNOLOGIES LLC | $38,648,021 | Department of Health and Human Services | 2026-11-15 | 75FCMC27F0004 |
-| NATIONAL OPINION RESEARCH CENTER | $32,559,906 | Department of Health and Human Services | 2026-12-01 | 75D30127F00019 |
-| STONEX FINANCIAL LTD | $28,127,883 | Department of the Treasury | 2026-11-12 | 2031JG27F56096 |
-| CROWLEY GOVERNMENT SERVICES, INC. | $24,657,159 | Department of Transportation | 2026-11-30 | 6933A227F00007N |
-| ELEVATED TECHNOLOGIES SERVICES, LLC | $22,970,490 | Department of Veterans Affairs | 2026-11-09 | 36C77627C0011 |
-| PAULSEN CONSTRUCTION LLC | $21,340,920 | Department of the Interior | 2026-11-13 | 140PP027C0008 |
-| ELEVATED TECHNOLOGIES SERVICES, LLC | $17,953,760 | Department of Veterans Affairs | 2026-11-09 | 36C77627C0010 |
-| BRISTOL DESIGN BUILD SERVICES, LLC | $16,146,091 | Department of Homeland Security | 2026-11-13 | 70ZS0727FPCNI0001 |
-| AITECH DEFENSE SYSTEMS INC | $15,381,506 | National Aeronautics and Space Administration | 2026-11-13 | 80GRC027C0003 |
-| ELEVATED TECHNOLOGIES SERVICES, LLC | $14,407,890 | Department of Veterans Affairs | 2026-11-09 | 36C77627C0009 |
-| BRISTON CONSTRUCTION, LLC | $14,236,580 | Department of Veterans Affairs | 2026-11-13 | 36C25627C0006 |
-| ELEVATED TECHNOLOGIES SERVICES, LLC | $13,967,020 | Department of Veterans Affairs | 2026-11-09 | 36C77627C0012 |
-| NATIONAL OPINION RESEARCH CENTER | $12,240,558 | Department of Health and Human Services | 2026-12-01 | 75D30127F00020 |
-| CLARK SEMPER TEK JV LLC | $10,520,790 | Department of Veterans Affairs | 2026-11-09 | 36C24927C0005 |
-| NORTH WIND GENERAL CONTRACTORS LLC | $9,254,918 | Department of the Interior | 2026-11-09 | 140LL027F0032 |
+| WALSH FEDERAL LLC | $60,000,000 | Department of Homeland Security | 2026-12-08 | 70B01C27F00000011 |
+| GENERAL ELECTRIC COMPANY | $59,339,148 | Department of Homeland Security | 2026-12-07 | 70Z03827FX0000005 |
+| SMITHCO CONSTRUCTION INC | $49,201,000 | Department of the Interior | 2026-12-08 | 140PP027C0022 |
+| INTERNATIONAL BUSINESS MACHINES CORPORATION | $35,783,585 | Department of State | 2026-10-23 | 19AQMM27C0056 |
+| ROSS GROUP CONSTRUCTION CORPORATION, LLC | $25,270,906 | National Aeronautics and Space Administration | 2026-12-07 | 80JSC027F0006 |
+| CONTI FEDERAL SERVICES, LLC | $24,823,561 | National Aeronautics and Space Administration | 2026-12-07 | 80JSC027F0005 |
+| PROCON CONSULTING LLC | $14,850,236 | Department of Homeland Security | 2026-12-11 | 70CMSW27C00000001 |
+| INFORMATION SYSTEMS & NETWORKS CORPORATION | $14,608,466 | Department of Housing and Urban Development | 2026-12-03 | 86614327C00001 |
+| DEAN KURTZ CONSTRUCTION COMPANY | $14,190,500 | Department of the Interior | 2026-12-11 | 140PP027C0016 |
+| DESIGN AND PRODUCTION INCORPORATED | $13,957,504 | Department of Homeland Security | 2026-12-09 | 70ZH0327F09230001 |
+| GOVERNMENT MARKETING AND PROCUREMENT, LLC | $13,866,431 | Department of Homeland Security | 2026-12-10 | 70B02C27F00000041 |
+| CRUISE VENTURES LLC | $13,078,800 | General Services Administration | 2026-12-07 | 47QMCB27F000B |
+| US TOWER CORP. | $12,851,902 | Department of Homeland Security | 2026-12-11 | 70B02C27F00000040 |
+| DLA TROOP SUPPORT | $12,000,000 | Department of Health and Human Services | 2026-12-15 | 75N98027C00007 |
+| CARAHSOFT TECHNOLOGY CORP | $11,478,277 | Department of Agriculture | 2026-12-05 | 128PTA27F0019 |
 
 Want this data for your own filters or on a schedule? Run the [USAspending awards Actor](https://apify.com/northpine-studio/usaspending-awards).
 
