@@ -4,27 +4,27 @@ description: "Phase 3 trials first posted on ClinicalTrials.gov in the last 7 da
 ---
 # New Phase 3 trials posted this week
 
-_Updated 2026-12-14. Source: ClinicalTrials.gov API v2. Generated automatically; figures are as reported by the source._
+_Updated 2026-12-28. Source: ClinicalTrials.gov API v2. Generated automatically; figures are as reported by the source._
 
-49 Phase 3 studies (including Phase 2/3) were first posted since 2026-12-07 and are recruiting or about to. The 15 with the largest planned enrollment:
+31 Phase 3 studies (including Phase 2/3) were first posted since 2026-12-21 and are recruiting or about to. The 15 with the largest planned enrollment:
 
 | Sponsor | Title | Planned enrollment | NCT ID |
 |---|---|---|---|
-| Alliance Foundation Trials, LLC. | Novel AdaptiVe SIgnatera-guided Strategy With Giredestrant as Adjuvant Therapy for ER-posi | 2572 | NCT07984769 |
-| AbbVie | A Study to Assess Adverse Events and Change in Disease Activity of Subcutaneous Injection  | 1750 | NCT07985445 |
-| Ruijin Hospital | Lymphadenectomy Under Neoadjuvant Immunochemotherapy in Gastric Cancer: A Randomized Nonin | 1260 | NCT07991750 |
-| Innovent Biopharmaceutical Technology (Hangzhou) Co., LTD. | A Clinical Study Comparing IBI354 Versus Trastuzumab Emtansine (T-DM1) as Postoperative Ad | 1200 | NCT07977736 |
-| University of Calgary | Late Thrombolysis Domain (ACT-LATE) Within the ACT-GLOBAL Adaptive Platform Trial-NCT06352 | 1200 | NCT07985978 |
-| Novartis Pharmaceuticals | A Clinical Trial to Learn More About the Safety and Effects of Farabursen in People With A | 966 | NCT07981012 |
-| GlaxoSmithKline | EMBOLD Prostate-304: A Study of Risvutatug Rezetecan Versus Docetaxel in Participants With | 960 | NCT07988006 |
-| Hoffmann-La Roche | A Clinical Study to Evaluate the Effects of Enicepatide Versus Semaglutide in Participants | 948 | NCT07988188 |
-| Crystalys Therapeutics | Phase 3 Extension Study of Dotinurad in Gout | 840 | NCT07985887 |
-| Summit Therapeutics | A Study of Ivonescimab Versus Durvalumab Following Concurrent Chemoradiation Therapy in Pa | 830 | NCT07986290 |
-| AbbVie | Study of Intramuscular Bretisilocin to Assess Adverse Events in Adult Participants With Ma | 775 | NCT07979478 |
-| Henan Cancer Hospital | Camparison of PHP and T-DXd-THP in Neoadjuvant Treatment of HER2+ Breast Cancer | 770 | NCT07984990 |
-| Hansoh BioMedical R&D Company | A Phase 3 Study of HS-20117-2 Plus mFOLFOX6 Versus Cetuximab Plus mFOLFOX6 as First-Line T | 600 | NCT07988032 |
-| Zhejiang Cancer Hospital | Sintilimab + IC + CCRT ± Bevacizumab in High-Risk LA-NPC: A Randomized Phase III Trial | 588 | NCT07984262 |
-| St. Olavs Hospital | Proton or Photon Radiotherapy for High-risk Prostate Cancer | 552 | NCT07984314 |
+| Sinocelltech Ltd. | Efficacy of a Recombinant Herpes Zoster Vaccine in Adults Aged 40 Years and Older | 10000 | NCT08006297 |
+| Harvard School of Public Health (HSPH) | Multiple Micronutrient Supplements (MMS) - Postpartum Optimized Supplementation Trial in T | 1575 | NCT08008182 |
+| Ki Hong Choi | SMart Angioplasty Research Team- Coronary micrOvascular Dysfunction Treated With SGLT2 Inh | 1000 | NCT08013707 |
+| Gan and Lee Pharmaceuticals, USA | Once-Weekly Insulin Ludefen Versus Once-Daily Insulin Glargine in Insulin-Naïve Adults Wit | 970 | NCT08004477 |
+| Shanghai Minwei Biotechnology Co., Ltd | Phase Ⅲ Study of MWN109 Tablet in Participants With Overweight or Obesity | 900 | NCT08016073 |
+| German CLL Study Group | A Phase 3 Trial of Fixed-duration (12 Cycles) Ve-netoclax/ Obinutuzumab vs. Fixed-duration | 813 | NCT08013408 |
+| Sanofi | Isatuximab and Linvoseltamab in Transplant-ineligible or Transplant-deferred Participants  | 775 | NCT08006804 |
+| ViiV Healthcare | A Study to Investigate Treatment-related Quality of Life (TRQoL), Efficacy, Safety, and Pa | 554 | NCT08012771 |
+| Eli Lilly and Company | A Study of LY4052031 Versus Gemcitabine Plus Cisplatin or Carboplatin in Participants With | 550 | NCT08012667 |
+| Ottawa Heart Institute Research Corporation | Using Smoking Cessation Products for Vaping Cessation | 549 | NCT08012524 |
+| Jiangsu Simcere Pharmaceutical Co., Ltd. | Sironestrant in Combination With Palbociclib Versus Fulvestrant in Combination With Palboc | 428 | NCT08007987 |
+| Eddingpharm (Zhuhai) Co., Ltd. | GB268 Combined With Chemotherapy as First-Line Treatment for Unresectable Locally Advanced | 418 | NCT08004555 |
+| Guangzhou University of Traditional Chinese Medicine | Zilongjin Tablets Combined With EGFR-TKIs in the Treatment of Non-Small Cell Lung Cancer | 411 | NCT08013057 |
+| Shandong Suncadia Medicine Co., Ltd. | HRS-2189 Combined With Fulvestrant for Advanced Breast Cancer | 400 | NCT08012732 |
+| Suzhou Suncadia Biopharmaceuticals Co., Ltd. | A Trial of Trastuzumab Rezetecan Plus Bevacizumab Versus Platinum-Based Chemotherapy Plus  | 400 | NCT08016216 |
 
 Want this data for your own filters or on a schedule? Run the [clinical trials search Actor](https://apify.com/northpine-studio/clinical-trials-search).
 
